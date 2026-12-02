@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Global GHG Emissions</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="https://unpkg.com/topojson@3.0.2/dist/topojson.min.js"></script>
+  </head>
+  <body>
+    <h1>Global Greenhouse Gas Emissions Dashboard</h1>
+    <div class="controls-panel">
+      <div class= "control-group">
+        <div class="control-label">Year</div> 
+        <div id="year-buttons" class="button-row"></div>
+      </div>
+      <div class= "control-group">
+        <div class="control-label">Metric</div> 
+        <div id="metric-buttons" class="button-row"></div>
+      </div>
+      <div class= "control-group">
+        <div class="control-label">Industry</div> 
+        <div id="industry-buttons" class="button-row"></div>  
+      </div>
+    </div>
+    <div id="graph-title" class="graph-title"></div>
+    <div class="top-row">
+      <div class="view-card">
+        <svg id="map-svg" width="700" height="460"></svg>
+      </div>
+      <div class="view-card">
+        <svg id="treemap-svg" width="700" height="460"></svg>
+        <div id="treemap-note" class="treemap-note"></div>
+      </div>
+    </div>
+    <div id="tooltip">
+      <div id="tooltip-title"></div>
+      <div id="tooltip-body"></div>
+    </div>
+    <script src="./js/index.js" type="module"></script>
+  </body>
+</html>
